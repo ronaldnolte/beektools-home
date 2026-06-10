@@ -22,7 +22,7 @@ export default function BeekToolsPortal() {
           </span>
         </div>
         <div className="text-[10px] font-bold text-[#7A7468] uppercase tracking-widest bg-white/50 backdrop-blur-sm px-3 py-1 rounded-full border border-white/85 shadow-sm">
-          v2.0 Active
+          v2.0.1
         </div>
       </header>
 
